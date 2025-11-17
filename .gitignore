@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# Django
+db.sqlite3
+*.log
+
+# Static and media (auto generated)
+staticfiles/
+media/
+
+# Bytecode
+*$py.class
+
+# OS / Editor junk files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
